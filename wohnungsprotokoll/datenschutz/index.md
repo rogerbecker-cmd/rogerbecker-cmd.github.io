@@ -3,7 +3,7 @@ title: "Datenschutzerklärung – Wohnungsprotokoll CH"
 lang: de
 ---
 
-[Wohnungsprotokoll CH](../) · [Hilfe](../support/) · [Datenschutz](../datenschutz/) · [Impressum](../impressum/) · [English](../privacy/)
+[Wohnungsprotokoll CH](../) · [Hilfe](../support/) · [Datenschutz](../datenschutz/) · [Impressum](../impressum/) · [English](../privacy/) · [Français](../confidentialite/) · [Italiano](../riservatezza/)
 
 # Datenschutzerklärung
 

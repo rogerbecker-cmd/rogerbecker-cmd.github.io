@@ -3,7 +3,7 @@ title: "Privacy Policy – Wohnungsprotokoll CH"
 lang: en
 ---
 
-[Wohnungsprotokoll CH](../) · [Help](../support/) · [Privacy](../privacy/) · [Legal notice](../impressum/) · [Deutsch](../datenschutz/)
+[Wohnungsprotokoll CH](../) · [Help](../support/) · [Privacy](../privacy/) · [Legal notice](../impressum/) · [Deutsch](../datenschutz/) · [Français](../confidentialite/) · [Italiano](../riservatezza/)
 
 # Wohnungsprotokoll CH Privacy Policy
 

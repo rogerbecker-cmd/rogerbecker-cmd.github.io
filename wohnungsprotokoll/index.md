@@ -40,3 +40,17 @@ Wohnungsprotokoll CH erscheint demnächst im App Store der Schweiz (iOS und iPad
 **Move-in and move-out inspection reports for iPhone and iPad.** Wohnungsprotokoll CH records the condition of a rental property when it is returned and handed over: prepare in the office, fill in room by room on site, collect signatures and send the report as a PDF. No account, no tracking – your data stays on your device and in your own iCloud.
 
 [Help](support/) · [Privacy policy](privacy/)
+
+---
+
+## Français
+
+**État des lieux d’entrée et de sortie pour iPhone et iPad.** Préparez au bureau, remplissez pièce par pièce sur place, faites signer et envoyez le PDF. Sans compte ni suivi – vos données restent sur votre appareil et dans votre iCloud.
+
+[Politique de confidentialité](confidentialite/)
+
+## Italiano
+
+**Verbali di consegna e riconsegna per iPhone e iPad.** Preparare in ufficio, compilare locale per locale sul posto, far firmare e inviare il PDF. Senza account né tracciamento – i suoi dati restano sul dispositivo e nel suo iCloud.
+
+[Informativa sulla protezione dei dati](riservatezza/)
