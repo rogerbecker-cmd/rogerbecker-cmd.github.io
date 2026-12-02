@@ -1,11 +1,11 @@
 ---
-title: "Hilfe und Kontakt – Wohnungsprotokoll CH"
+title: "Hilfe und Kontakt – Wohnungsprotokoll CH-D-A"
 lang: de
 ---
 
-[Wohnungsprotokoll CH](../) · [Hilfe](../support/) · [Datenschutz](../datenschutz/) · [Impressum](../impressum/) · [English](../privacy/)
+[Wohnungsprotokoll CH-D-A](../) · [Hilfe](../support/) · [Datenschutz](../datenschutz/) · [Impressum](../impressum/) · [English](../privacy/)
 
-# Wohnungsprotokoll CH – Hilfe und Kontakt
+# Wohnungsprotokoll CH-D-A – Hilfe und Kontakt
 
 Fragen, Fehler oder Ideen? Schreiben Sie an **erdwind@live.de** – wir antworten in der Regel
 innerhalb von zwei Werktagen. Bitte nennen Sie das Gerät, die iOS-Version und die Version der
@@ -43,7 +43,7 @@ sondern lässt Sie wählen, welche Fassung gilt – oder beide behalten.
 
 ---
 
-# Wohnungsprotokoll CH – Help and contact
+# Wohnungsprotokoll CH-D-A – Help and contact
 
 Questions, bugs or ideas? Email **erdwind@live.de** – we usually reply within two working
 days. Please include your device, the iOS version and the app version (Settings › Legal).

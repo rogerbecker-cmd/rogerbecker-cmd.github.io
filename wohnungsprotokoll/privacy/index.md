@@ -1,15 +1,15 @@
 ---
-title: "Privacy Policy – Wohnungsprotokoll CH"
+title: "Privacy Policy – Wohnungsprotokoll CH-D-A"
 lang: en
 ---
 
-[Wohnungsprotokoll CH](../) · [Help](../support/) · [Privacy](../privacy/) · [Legal notice](../impressum/) · [Deutsch](../datenschutz/) · [Français](../confidentialite/) · [Italiano](../riservatezza/)
+[Wohnungsprotokoll CH-D-A](../) · [Help](../support/) · [Privacy](../privacy/) · [Legal notice](../impressum/) · [Deutsch](../datenschutz/) · [Français](../confidentialite/) · [Italiano](../riservatezza/)
 
-# Wohnungsprotokoll CH Privacy Policy
+# Wohnungsprotokoll CH-D-A Privacy Policy
 
 Last updated: December 1, 2026
 
-This privacy policy applies to the app "Wohnungsprotokoll CH" for iPhone and iPad. It follows the Swiss Federal Act on Data Protection (FADP) and, where applicable, the EU General Data Protection Regulation (GDPR). The German version is authoritative.
+This privacy policy applies to the app "Wohnungsprotokoll CH-D-A" for iPhone and iPad. It follows the Swiss Federal Act on Data Protection (FADP) and, where applicable, the EU General Data Protection Regulation (GDPR). The German version is authoritative.
 
 ## 1. Controller
 

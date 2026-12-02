@@ -1,9 +1,9 @@
 ---
-title: "Haftungsausschluss – Wohnungsprotokoll CH"
+title: "Haftungsausschluss – Wohnungsprotokoll CH-D-A"
 lang: de
 ---
 
-[Wohnungsprotokoll CH](../) · [Hilfe](../support/) · [Datenschutz](../datenschutz/) · [Impressum](../impressum/) · [English](../privacy/)
+[Wohnungsprotokoll CH-D-A](../) · [Hilfe](../support/) · [Datenschutz](../datenschutz/) · [Impressum](../impressum/) · [English](../privacy/)
 
 # Haftungsausschluss
 
@@ -11,7 +11,7 @@ Stand: 1. Dezember 2026
 
 ## 1. Zweck der App
 
-«Wohnungsprotokoll CH» ist ein Hilfsmittel, um den Zustand einer Wohnung, eines Gewerberaums, eines Park- oder Garagenplatzes oder eines Aussenlagerplatzes bei Übergabe oder Rückgabe zu erfassen und als PDF festzuhalten. Die App leistet keine Rechtsberatung. Sie ersetzt nicht die Beurteilung durch eine Fachperson, etwa eine Mieter- oder Hauseigentümerorganisation oder eine Anwältin bzw. einen Anwalt.
+«Wohnungsprotokoll CH-D-A» ist ein Hilfsmittel, um den Zustand einer Wohnung, eines Gewerberaums, eines Park- oder Garagenplatzes oder eines Aussenlagerplatzes bei Übergabe oder Rückgabe zu erfassen und als PDF festzuhalten. Die App leistet keine Rechtsberatung. Sie ersetzt nicht die Beurteilung durch eine Fachperson, etwa eine Mieter- oder Hauseigentümerorganisation oder eine Anwältin bzw. einen Anwalt.
 
 ## 2. Verantwortung für den Inhalt
 

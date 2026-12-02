@@ -1,13 +1,13 @@
 ---
-title: "Lizenzvereinbarung – Wohnungsprotokoll CH"
+title: "Lizenzvereinbarung – Wohnungsprotokoll CH-D-A"
 lang: de
 ---
 
-[Wohnungsprotokoll CH](../) · [Hilfe](../support/) · [Datenschutz](../datenschutz/) · [Impressum](../impressum/) · [English](../privacy/)
+[Wohnungsprotokoll CH-D-A](../) · [Hilfe](../support/) · [Datenschutz](../datenschutz/) · [Impressum](../impressum/) · [English](../privacy/)
 
 # Lizenzvereinbarung
 
-Endbenutzer-Lizenzvereinbarung für die App «Wohnungsprotokoll CH»
+Endbenutzer-Lizenzvereinbarung für die App «Wohnungsprotokoll CH-D-A»
 
 Stand: 1. Dezember 2026
 

@@ -1,9 +1,9 @@
 ---
-title: "Impressum – Wohnungsprotokoll CH"
+title: "Impressum – Wohnungsprotokoll CH-D-A"
 lang: de
 ---
 
-[Wohnungsprotokoll CH](../) · [Hilfe](../support/) · [Datenschutz](../datenschutz/) · [Impressum](../impressum/) · [English](../privacy/)
+[Wohnungsprotokoll CH-D-A](../) · [Hilfe](../support/) · [Datenschutz](../datenschutz/) · [Impressum](../impressum/) · [English](../privacy/)
 
 # Impressum
 

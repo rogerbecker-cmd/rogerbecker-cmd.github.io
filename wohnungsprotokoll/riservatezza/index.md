@@ -1,9 +1,9 @@
 ---
-title: "Informativa sulla protezione dei dati – Wohnungsprotokoll CH"
+title: "Informativa sulla protezione dei dati – Wohnungsprotokoll CH-D-A"
 lang: it
 ---
 
-[Wohnungsprotokoll CH](../) · [Aiuto](../support/) · [Deutsch](../datenschutz/) · [English](../privacy/) · [Français](../confidentialite/) · [Impressum](../impressum/)
+[Wohnungsprotokoll CH-D-A](../) · [Aiuto](../support/) · [Deutsch](../datenschutz/) · [English](../privacy/) · [Français](../confidentialite/) · [Impressum](../impressum/)
 
 # Informativa sulla protezione dei dati
 
@@ -11,7 +11,7 @@ Stato: 1° dicembre 2026
 
 Fa fede la versione tedesca.
 
-La presente informativa sulla protezione dei dati si applica all’app «Wohnungsprotokoll CH» per iPhone e iPad. Si fonda sulla legge federale svizzera sulla protezione dei dati (LPD) e, nella misura in cui sia applicabile, sul regolamento generale dell’UE sulla protezione dei dati (RGPD).
+La presente informativa sulla protezione dei dati si applica all’app «Wohnungsprotokoll CH-D-A» per iPhone e iPad. Si fonda sulla legge federale svizzera sulla protezione dei dati (LPD) e, nella misura in cui sia applicabile, sul regolamento generale dell’UE sulla protezione dei dati (RGPD).
 
 ## 1. Titolare del trattamento
 

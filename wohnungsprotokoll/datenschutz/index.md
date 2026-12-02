@@ -1,15 +1,15 @@
 ---
-title: "Datenschutzerklärung – Wohnungsprotokoll CH"
+title: "Datenschutzerklärung – Wohnungsprotokoll CH-D-A"
 lang: de
 ---
 
-[Wohnungsprotokoll CH](../) · [Hilfe](../support/) · [Datenschutz](../datenschutz/) · [Impressum](../impressum/) · [English](../privacy/) · [Français](../confidentialite/) · [Italiano](../riservatezza/)
+[Wohnungsprotokoll CH-D-A](../) · [Hilfe](../support/) · [Datenschutz](../datenschutz/) · [Impressum](../impressum/) · [English](../privacy/) · [Français](../confidentialite/) · [Italiano](../riservatezza/)
 
 # Datenschutzerklärung
 
 Stand: 1. Dezember 2026
 
-Diese Datenschutzerklärung gilt für die App «Wohnungsprotokoll CH» für iPhone und iPad. Sie richtet sich nach dem Schweizer Bundesgesetz über den Datenschutz (DSG) und, soweit anwendbar, nach der Datenschutz-Grundverordnung der EU (DSGVO).
+Diese Datenschutzerklärung gilt für die App «Wohnungsprotokoll CH-D-A» für iPhone und iPad. Sie richtet sich nach dem Schweizer Bundesgesetz über den Datenschutz (DSG) und, soweit anwendbar, nach der Datenschutz-Grundverordnung der EU (DSGVO).
 
 ## 1. Verantwortlicher
 

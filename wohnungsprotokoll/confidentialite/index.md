@@ -1,9 +1,9 @@
 ---
-title: "Politique de confidentialité – Wohnungsprotokoll CH"
+title: "Politique de confidentialité – Wohnungsprotokoll CH-D-A"
 lang: fr
 ---
 
-[Wohnungsprotokoll CH](../) · [Aide](../support/) · [Deutsch](../datenschutz/) · [English](../privacy/) · [Italiano](../riservatezza/) · [Impressum](../impressum/)
+[Wohnungsprotokoll CH-D-A](../) · [Aide](../support/) · [Deutsch](../datenschutz/) · [English](../privacy/) · [Italiano](../riservatezza/) · [Impressum](../impressum/)
 
 # Politique de confidentialité
 
@@ -11,7 +11,7 @@ Version du 1er décembre 2026
 
 La version allemande fait foi.
 
-La présente politique de confidentialité s’applique à l’app « Wohnungsprotokoll CH » pour iPhone et iPad. Elle se fonde sur la loi fédérale suisse sur la protection des données (LPD) et, dans la mesure où il est applicable, sur le règlement général de l’UE sur la protection des données (RGPD).
+La présente politique de confidentialité s’applique à l’app « Wohnungsprotokoll CH-D-A » pour iPhone et iPad. Elle se fonde sur la loi fédérale suisse sur la protection des données (LPD) et, dans la mesure où il est applicable, sur le règlement général de l’UE sur la protection des données (RGPD).
 
 ## 1. Responsable du traitement
 
