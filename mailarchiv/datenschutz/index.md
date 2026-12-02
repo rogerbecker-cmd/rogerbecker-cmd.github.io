@@ -7,7 +7,7 @@ lang: de
 
 # Datenschutzerklärung für MailArchiv
 
-Stand: 23. November 2026
+Stand: 2. Dezember 2026
 
 ## Kurz gesagt
 
@@ -51,13 +51,19 @@ Sie schalten die Verschlüsselung in den Kontoeinstellungen ausdrücklich ab. Wi
 Mailprogramm sieht Ihr Anbieter dabei Ihre IP-Adresse und die Zugriffe. Dafür gilt die
 Datenschutzerklärung Ihres Mailanbieters.
 
-**b) Anmeldung über Google oder Microsoft (nur falls in Ihrer Version verfügbar).** Bei der
-Browser-Anmeldung melden Sie sich in Ihrem Standardbrowser direkt bei Google bzw. Microsoft
-an; MailArchiv sieht Ihr Passwort nicht. MailArchiv erhält dabei die Berechtigung, Ihr
-Postfach per IMAP zu lesen, sowie Ihre E-Mail-Adresse. Der Anmeldeschlüssel wird
-verschlüsselt auf Ihrem Mac gespeichert und nur an den jeweiligen Anbieter übertragen. Sie
-können die Berechtigung jederzeit in Ihrem Google- bzw. Microsoft-Konto widerrufen.
-Die Nutzung von Daten, die MailArchiv über Google-APIs erhält, entspricht der
+**b) Anmeldung über Microsoft (Outlook.com, Hotmail, Microsoft 365).** Bei diesen Konten
+melden Sie sich in Ihrem Standardbrowser direkt bei Microsoft an; MailArchiv sieht Ihr
+Passwort nicht. Für die Rückleitung aus dem Browser öffnet MailArchiv kurzzeitig einen nur auf
+Ihrem Mac erreichbaren Anschluss (127.0.0.1/localhost). MailArchiv erhält dabei die
+Berechtigung, Ihr Postfach per IMAP zu lesen, sowie Ihre E-Mail-Adresse. Der
+Anmeldeschlüssel wird verschlüsselt auf Ihrem Mac gespeichert und nur an Microsoft
+übertragen. Sie können die Berechtigung jederzeit in Ihrem Microsoft-Konto widerrufen. Es gilt
+zusätzlich die Datenschutzerklärung von Microsoft.
+
+Eine entsprechende Anmeldung über Google ist für neue Konten derzeit nicht verfügbar; Gmail
+nutzen Sie mit einem App-Passwort (siehe a). Sobald die Google-Anmeldung angeboten wird, gilt
+für sie dasselbe wie für Microsoft, und die Nutzung von Daten, die MailArchiv über Google-APIs
+erhält, entspricht der
 [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy),
 einschließlich der Anforderungen zur eingeschränkten Nutzung („Limited Use“): Die Daten
 werden ausschließlich auf Ihrem Mac zur Archivierung verwendet, nicht an uns oder Dritte

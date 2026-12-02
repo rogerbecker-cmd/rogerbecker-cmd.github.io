@@ -7,7 +7,7 @@ lang: en
 
 # MailArchiv Privacy Policy
 
-Last updated: November 23, 2026
+Last updated: December 2, 2026
 
 ## In short
 
@@ -49,13 +49,17 @@ connection is encrypted (TLS or STARTTLS) unless you explicitly turn encryption 
 account settings. As with any mail app, your provider sees your IP address and the access.
 Your provider's privacy policy applies to this.
 
-**b) Sign-in with Google or Microsoft (only if available in your version).** With browser
-sign-in, you sign in directly with Google or Microsoft in your default browser; MailArchiv
-never sees your password. MailArchiv receives permission to read your mailbox via IMAP and
-your email address. The sign-in token is stored encrypted on your Mac and is only ever sent
-to that provider. You can revoke the permission at any time in your Google or Microsoft
-account.
-MailArchiv's use of information received from Google APIs adheres to the
+**b) Sign-in with Microsoft (Outlook.com, Hotmail, Microsoft 365).** For these accounts you
+sign in directly with Microsoft in your default browser; MailArchiv never sees your password.
+To receive the response from the browser, MailArchiv briefly opens a port that is reachable
+only on your Mac (127.0.0.1/localhost). MailArchiv receives permission to read your mailbox
+via IMAP and your email address. The sign-in token is stored encrypted on your Mac and is
+only ever sent to Microsoft. You can revoke the permission at any time in your Microsoft
+account. Microsoft's privacy statement applies as well.
+
+Sign-in with Google is currently not available for new accounts; you use Gmail with an
+app-specific password (see a). Once Google sign-in is offered, the same applies as for
+Microsoft, and MailArchiv's use of information received from Google APIs adheres to the
 [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy),
 including the Limited Use requirements: the data is used solely on your Mac to create your
 archive, is not transferred to us or third parties, is not used for advertising, and is not
