@@ -3,11 +3,11 @@ title: "Privacy Policy – Almglück"
 lang: en
 ---
 
-[Almglück](../) · [Help](../support/) · [Privacy](../privacy/) · [Legal notice](../impressum/) · [Deutsch](../datenschutz/)
+[Almglück](../) · [Help](../support/) · [Privacy](../privacy/) · [Legal notice](../impressum/) · [Deutsch](../datenschutz/) · [Français](../confidentialite/) · [Italiano](../riservatezza/) · [Español](../privacidad/)
 
 # Almglück Privacy Policy
 
-Last updated: December 5, 2026
+Last updated: December 7, 2026
 
 This privacy policy applies to the game "Almglück – Alpine Village" for iPhone and iPad. It follows the Swiss Federal
 Act on Data Protection (FADP) and, where applicable, the EU General Data Protection Regulation (GDPR). The German
@@ -49,11 +49,11 @@ responsible for this, according to your settings and Apple's privacy policy.
 
 ## 3. In-app purchases
 
-You can optionally buy Edelweiss packs in the app. Payment and processing are handled entirely by Apple's App Store
+You can optionally buy Edelweiss packs and permanent purchases (Alpine Chronicle, Friend of the Farm) in the app. Payment and processing are handled entirely by Apple's App Store
 (StoreKit). We never see your payment details or your Apple Account.
 
-The app only receives Apple's confirmation of which pack was bought and a transaction number. Both are processed only
-on your device to credit the Edelweiss (performance of a contract; where the GDPR applies, Art. 6(1)(b) GDPR). Apple's
+The app only receives Apple's confirmation of what was bought and a transaction number. Both are processed only on
+your device to credit the purchase (performance of a contract; where the GDPR applies, Art. 6(1)(b) GDPR). Apple's
 processing is governed by [Apple's privacy policy](https://www.apple.com/legal/privacy/).
 
 ## 4. Notifications

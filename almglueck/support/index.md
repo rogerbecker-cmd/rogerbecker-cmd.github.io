@@ -3,7 +3,7 @@ title: "Hilfe und Kontakt – Almglück"
 lang: de
 ---
 
-[Almglück](../) · [Hilfe](../support/) · [Datenschutz](../datenschutz/) · [Impressum](../impressum/) · [English](../privacy/)
+[Almglück](../) · [Hilfe](../support/) · [Datenschutz](../datenschutz/) · [Impressum](../impressum/) · [English](../privacy/) · [Français](../aide/) · [Italiano](../aiuto/) · [Español](../ayuda/)
 
 # Almglück – Hilfe und Kontakt
 
@@ -23,8 +23,9 @@ offenen Käufen und schreibt sie genau einmal gut. Im Herkunftsbuch (auf den Ede
 als „Gekauft“. Kommt es trotzdem nicht an, schreib uns bitte mit dem Datum des Kaufs.
 
 **Kann ich Käufe wiederherstellen?**
-Edelweiß-Pakete sind Verbrauchsartikel: Sie werden deinem Spielstand gutgeschrieben und gehören danach zu ihm. Löschst
-du die App samt Spielstand, ist auch das gekaufte Edelweiß weg. Eine Erstattung beantragst du bei Apple unter
+Almchronik und Almhof-Freund sind Dauerkäufe: Im Laden unter „Käufe wiederherstellen“ holst du sie auf jedes Gerät mit
+deiner Apple-ID zurück. Edelweiß-Pakete und das Willkommenspaket sind Verbrauchsartikel: Sie werden deinem Spielstand
+gutgeschrieben und gehören danach zu ihm. Löschst du die App samt Spielstand, ist auch das gekaufte Edelweiß weg. Eine Erstattung beantragst du bei Apple unter
 [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
 **Läuft das Spiel weiter, wenn ich es schließe?**
@@ -43,8 +44,9 @@ Ausschalten kannst du sie dort oder in den iOS-Einstellungen unter Mitteilungen.
 Ja, in den iOS-Einstellungen unter Bildschirmzeit › Beschränkungen › Käufe im iTunes & App Store. In der
 Familienfreigabe gibt es außerdem die „Kaufanfrage“.
 
-**Gibt es Almglück auf Englisch?**
-Noch nicht. Das Spiel ist derzeit nur auf Deutsch.
+**In welchen Sprachen gibt es Almglück?**
+Auf Deutsch, Englisch, Französisch, Italienisch und Spanisch. Das Spiel folgt der Sprache deines Geräts; in den
+Einstellungen des Spiels kannst du sie auch selbst wählen.
 
 ---
 
@@ -61,11 +63,12 @@ computer, your progress is normally included. Syncing between several devices is
 
 **I bought Edelweiss but it did not arrive.**
 Restart the game while your device is online. Almglück checks with Apple for unfinished purchases at startup and
-credits each one exactly once. The Edelweiss ledger (tap the Edelweiss counter) lists every purchase as "Gekauft"
-(bought). If it still does not arrive, email us with the date of the purchase.
+credits each one exactly once. The Edelweiss ledger (tap the Edelweiss counter) lists every purchase as "Purchased". If it still does not arrive, email us with the date of the purchase.
 
 **Can I restore purchases?**
-Edelweiss packs are consumables: they are added to your save and belong to it. If you delete the app together with your
+The Alpine Chronicle and Friend of the Farm are permanent purchases: use "Restore purchases" in the shop to get them
+back on any device with your Apple ID. Edelweiss packs and the Welcome Pack are consumables: they are added to your save
+and belong to it. If you delete the app together with your
 save, the purchased Edelweiss is gone as well. To request a refund, visit
 [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
@@ -76,5 +79,6 @@ Yes. Fields grow, animals and workshops keep working. Nothing spoils and nothing
 In the game's settings. Almglück sends at most two notifications a day and never between 9 pm and 8 am. You can turn
 them off there or in the iOS Settings under Notifications.
 
-**Is Almglück available in English?**
-Not yet. The game is currently available in German only.
+**Which languages is Almglück available in?**
+English, German, French, Italian and Spanish. The game follows your device language; you can also choose it yourself
+in the game's settings.

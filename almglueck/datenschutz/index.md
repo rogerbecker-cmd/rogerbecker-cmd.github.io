@@ -3,11 +3,11 @@ title: "Datenschutzerklärung – Almglück"
 lang: de
 ---
 
-[Almglück](../) · [Hilfe](../support/) · [Datenschutz](../datenschutz/) · [Impressum](../impressum/) · [English](../privacy/)
+[Almglück](../) · [Hilfe](../support/) · [Datenschutz](../datenschutz/) · [Impressum](../impressum/) · [English](../privacy/) · [Français](../confidentialite/) · [Italiano](../riservatezza/) · [Español](../privacidad/)
 
 # Datenschutzerklärung für Almglück
 
-Stand: 5. Dezember 2026
+Stand: 7. Dezember 2026
 
 Diese Datenschutzerklärung gilt für das Spiel „Almglück – Mein Alpendorf“ für iPhone und iPad. Sie richtet sich nach dem
 Schweizer Datenschutzgesetz (DSG) und, soweit anwendbar, nach der EU-Datenschutz-Grundverordnung (DSGVO).
@@ -49,11 +49,11 @@ verantwortlich, nach deinen Einstellungen und der Datenschutzrichtlinie von Appl
 
 ## 3. In-App-Käufe
 
-In der App kannst du optional Edelweiß-Pakete kaufen. Bezahlung und Abwicklung laufen vollständig über den App Store
+In der App kannst du optional Edelweiß-Pakete und Dauerkäufe (Almchronik, Almhof-Freund) kaufen. Bezahlung und Abwicklung laufen vollständig über den App Store
 von Apple (StoreKit). Deine Zahlungsdaten und deine Apple-ID sehen wir nicht.
 
-Die App erhält von Apple nur die Bestätigung, welches Paket gekauft wurde, und eine Transaktionsnummer. Beides wird nur
-auf deinem Gerät verarbeitet, um das Edelweiß gutzuschreiben (Vertragserfüllung; soweit die DSGVO anwendbar ist,
+Die App erhält von Apple nur die Bestätigung, was gekauft wurde, und eine Transaktionsnummer. Beides wird nur auf
+deinem Gerät verarbeitet, um den Kauf gutzuschreiben (Vertragserfüllung; soweit die DSGVO anwendbar ist,
 Art. 6 Abs. 1 lit. b DSGVO). Für die Verarbeitung durch Apple gilt die
 [Datenschutzrichtlinie von Apple](https://www.apple.com/de/legal/privacy/).
 
