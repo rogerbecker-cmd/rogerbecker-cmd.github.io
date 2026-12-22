@@ -1,0 +1,78 @@
+{
+  "format": "lumenstudio.exportpreset",
+  "presets": [
+    {
+      "aspect": {
+        "height": 9,
+        "width": 16
+      },
+      "bitrateMbps": 10,
+      "codec": "h264",
+      "container": "mp4",
+      "fps": [
+        24,
+        25,
+        30,
+        50,
+        60
+      ],
+      "hdrAllowed": false,
+      "height": 1080,
+      "highFrameRateBitrateMbps": 15,
+      "maxFileSizeBytes": 3000000000,
+      "minDurationSeconds": 1,
+      "name": "OnlyFans quer",
+      "notes": "Querformat 16:9, MP4 mit H.264, höchstens 3 GB pro Video.",
+      "width": 1920
+    },
+    {
+      "aspect": {
+        "height": 16,
+        "width": 9
+      },
+      "bitrateMbps": 10,
+      "codec": "h264",
+      "container": "mp4",
+      "fps": [
+        24,
+        25,
+        30,
+        50,
+        60
+      ],
+      "hdrAllowed": false,
+      "height": 1920,
+      "highFrameRateBitrateMbps": 15,
+      "maxFileSizeBytes": 3000000000,
+      "minDurationSeconds": 1,
+      "name": "OnlyFans hochkant",
+      "notes": "Hochformat 9:16, MP4 mit H.264, höchstens 3 GB pro Video.",
+      "width": 1080
+    },
+    {
+      "aspect": {
+        "height": 9,
+        "width": 16
+      },
+      "bitrateMbps": 40,
+      "codec": "hevc",
+      "container": "mp4",
+      "fps": [
+        24,
+        25,
+        30,
+        50,
+        60
+      ],
+      "hdrAllowed": false,
+      "height": 2160,
+      "highFrameRateBitrateMbps": 60,
+      "maxFileSizeBytes": 25000000000,
+      "minDurationSeconds": 120,
+      "name": "OnlyFans TV 4K",
+      "notes": "TV-Kanal in 4K mit HEVC: mindestens 2 Minuten, höchstens 25 GB pro Video.",
+      "width": 3840
+    }
+  ],
+  "version": 1
+}
